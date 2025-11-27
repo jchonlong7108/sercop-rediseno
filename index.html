@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Procesos - SERCOP (Rediseño Responsivo)</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <img class="logo-img" src="img/Logo_sercop.png"></img>
+            <div class="logo-area">
+                <h1>Sistema Oficial de Contratación Pública</h1>
+                <span class="subtitle">Búsqueda de Procesos</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="active">Buscador</a>
+                <a href="#">Entidades</a>
+                <a href="#">Mis Procesos</a>
+                <a href="#" class="btn-logout">Cerrar Sesión</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="search-panel">
+            <h2><span class="icon">🔍</span> Filtros de Búsqueda</h2>
+            
+            <form class="search-form">
+                <div class="form-group">
+                    <label for="palabras">Palabras Claves</label>
+                    <input type="text" id="palabras" placeholder="Ej: Servicio de limpieza...">
+                </div>
+
+                <div class="form-group">
+                    <label for="entidad">Entidad Contratante</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="entidad" placeholder="Buscar entidad...">
+                        <button type="button" class="btn-icon">🔎</button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="tipo">Tipo de Contratación</label>
+                    <select id="tipo">
+                        <option value="">-- TODOS --</option>
+                        <option value="licitacion">Licitación</option>
+                        <option value="subasta">Subasta Inversa Electrónica</option>
+                        <option value="menor">Menor Cuantía</option>
+                        <option value="cotizacion">Cotización</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="estado">Estado del Proceso</label>
+                    <select id="estado">
+                        <option value="">-- TODOS --</option>
+                        <option value="pub">En Recepción</option>
+                        <option value="adj">Adjudicada</option>
+                        <option value="des">Desierta</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="codigo">Código del Proceso</label>
+                    <input type="text" id="codigo" placeholder="Ej: LICO-2025-001">
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary">Limpiar</button>
+                    <button type="submit" class="btn-primary">Buscar Procesos</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="results-panel">
+            <h3>Resultados de la búsqueda</h3>
+            
+            <table class="responsive-table">
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Entidad Contratante</th>
+                        <th>Objeto del Proceso</th>
+                        <th>Estado</th>
+                        <th>Provincia</th>
+                        <th>Fecha Pub.</th>
+                        <th>Presupuesto</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Código">SIE-GAD-2025-045</td>
+                        <td data-label="Entidad">GAD MUNICIPAL DE PORTOVIEJO</td>
+                        <td data-label="Objeto">CONSTRUCCIÓN DE ACERAS Y BORDILLOS ZONA NORTE</td>
+                        <td data-label="Estado"><span class="badge recepcion">En Recepción</span></td>
+                        <td data-label="Provincia">Manabí</td>
+                        <td data-label="Fecha Pub.">27/11/2025</td>
+                        <td data-label="Presupuesto" class="monto">$ 145,000.00</td>
+                        <td data-label="Acciones"><a href="#" class="btn-table">Ver</a></td>
+                    </tr>
+                    
+                    <tr>
+                        <td data-label="Código">LICO-EP-2025-102</td>
+                        <td data-label="Entidad">GAD MUNICIPAL DE QUITO</td>
+                        <td data-label="Objeto">SERVICIO DE SEGURIDAD PRIVADA PARA INSTALACIONES</td>
+                        <td data-label="Estado"><span class="badge adjudicada">Adjudicada</span></td>
+                        <td data-label="Provincia">Pichincha</td>
+                        <td data-label="Fecha Pub.">20/11/2025</td>
+                        <td data-label="Presupuesto" class="monto">$ 82,500.00</td>
+                        <td data-label="Acciones"><a href="#" class="btn-table">Ver</a></td>
+                    </tr>
+
+                     <tr>
+                        <td data-label="Código">MC-HOS-2025-009</td>
+                        <td data-label="Entidad">HOSPITAL GENERAL DE GUAYAQUIL</td>
+                        <td data-label="Objeto">ADQUISICIÓN DE INSUMOS MÉDICOS DESCARTABLES</td>
+                        <td data-label="Estado"><span class="badge desierta">Desierta</span></td>
+                        <td data-label="Provincia">Guayas</td>
+                        <td data-label="Fecha Pub.">15/11/2025</td>
+                        <td data-label="Presupuesto" class="monto">$ 25,000.00</td>
+                        <td data-label="Acciones"><a href="#" class="btn-table">Ver</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Copyright © 2025 Servicio Nacional de Contratación Pública</p>
+        </div>
+    </footer>
+
+</body>
+</html>
